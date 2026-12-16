@@ -1,16 +1,38 @@
 ## Hi there 👋
+Hi, I'm an Aspiring Data Engineer 👋
 
-<!--
-**omkardeepakachari/omkardeepakachari** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data Engineering | Financial Technology | AI
 
-Here are some ideas to get you started:
+I'm a B.Tech student specializing in Artificial Intelligence and Data Science.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm learning to build reliable data pipelines and financial data systems through practical projects.
+
+Skills I'm Learning
+
+- Python
+- SQL
+- PostgreSQL
+- Pandas
+- Git & GitHub
+- Linux
+- AWS
+- Data Engineering
+
+Projects
+
+ReconX
+
+Financial Data Reliability Platform focused on transaction reconciliation, bookkeeping, ledger management and data quality.
+
+MarketPulse
+
+Market Risk and Time-Series Intelligence Platform.
+
+Career Interests
+
+- Data Engineering
+- Financial Data Engineering
+- Backend Development
+- Artificial Intelligence
+
+My approach: Learn → Build → Test → Improve.
